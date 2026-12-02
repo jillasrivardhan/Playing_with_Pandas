@@ -239,7 +239,7 @@ This project is open-source and is intended for educational and learning purpose
 
 **Sri Vardhan**
 
-Aspiring **Data Analyst | Python Developer | Machine Learning Enthusiast**
+Aspiring **Python Developer | Machine Learning Enthusiast**
 
 Passionate about learning, building real-world projects, and sharing knowledge through practical examples using Python, Pandas, and Data Science tools.
 
